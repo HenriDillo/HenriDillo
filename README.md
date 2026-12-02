@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I’m Henri Dillo
 
-<!--
-**HenriDillo/HenriDillo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build responsive websites and web apps. My projects range from translating Figma designs into React interfaces to building PHP applications with database-backed features. I study Computer Science at Ateneo de Davao University.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Plumbers — Figma to React
+I turned a Figma template into a responsive React and TypeScript landing page for a fictional plumbing business. Try choosing a service and opening the quote form to see how the selection carries through.
+
+[Try the live demo](https://plumbers-henridillo.vercel.app) · [View the source](https://github.com/HenriDillo/plumbers-figma-react-demo)
+
+### Kaon Ta! Davao
+I built this Davao eatery directory with PHP and Blade. It includes eatery listings, reviews, and validated forms. The README includes screenshots and local setup instructions.
+
+[View screenshots and source](https://github.com/HenriDillo/PrefinalProject-Dillo-KaonTaDavao#screenshots)
+
+### PNP website redesign concept
+I explored how a responsive layout and reusable components could make a public-service website easier to browse. The project includes desktop and mobile previews.
+
+[View the redesign and source](https://github.com/HenriDillo/PNPRedesign#screenshots--preview)
